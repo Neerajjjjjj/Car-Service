@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CarWash</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar px-4">
+  <div class="container-fluid px-0">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold text-white" href="#">Car<span class="text-warning">Wash</span></a>
+
+    <!-- Mobile Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Center Links -->
+    <div class="collapse navbar-collapse justify-content-center p-2" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item mx-2"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Pages</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="./chemicals.html">Chemicals</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="./giftcards.html">Gift Cards</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Portfolio</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Shortcodes</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Search Icon -->
+    <div class="d-none d-lg-block ms-auto">
+      <a href="#" class="text-white fs-5"><i class="fas fa-search"></i></a>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <header class="hero-section d-flex align-items-center justify-content-center text-center">
+    <div class="hero-content text-white">
+      <h2 class="fw-bold">Give your Car</h2>
+      <h1 class="fw-bold"><span class="text-warning">The Best Treat</span></h1>
+      <p class="fs-4 my-3"><i class="fas fa-phone me-2"></i><strong>112 331 3354</strong></p>
+      <a href="#" class="text-white fs-5 text-decoration-none">
+        Drive in <i class="fas fa-arrow-right text-warning ms-2"></i>
+      </a>
+    </div>
+  </header>
+<!-- Feature Section -->
+<section class="features-section py-5">
+  <div class="container">
+    <div class="row g-4 text-center pt-4 pb-4 text-md-start justify-content-center align-items-start">
+      
+      <!-- Feature 1 -->
+      <div class="col-md-4">
+        <div class="feature-box position-relative p-4">
+          <i class="fas fa-user-cog bg-icon"></i>
+          <h5 class="fw-bold mt-4">Trained Professionals</h5>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris ac ornare felis. Nam</p>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="col-md-4">
+        <div class="feature-box position-relative p-4">
+          <i class="fas fa-tachometer-alt bg-icon"></i>
+          <h5 class="fw-bold mt-4">Perfect Quality</h5>
+          <p>Mauris ac ornare felis. Nam velit neque, blandit id placerat eu, venenatis at purus.</p>
+        </div>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="col-md-4">
+        <div class="feature-box position-relative p-4">
+          <i class="fas fa-oil-can bg-iconn"></i>
+          <h5 class="fw-bold mt-4">Best Products Used</h5>
+          <p>Nam velit neque, blandit id placerat eu, venenatis at purus. Nunc maximus ultrices</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Column -->
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3">About <span class="text-warning">CarWash</span></h2>
+        <h6 class="text-warning mb-2">The Car Wash Appointment</h6>
+        <hr class="custom-line mb-4">
+        <p class="mb-4">
+          Our service is not just a wash as it is a real treatment for your car. The car gets a rebirth due to our CCS which is truly regenerative therapy. Research has shown, steam pressure cleaning prevents corrosion for a period of 2 years when compared to the regular use of water for cleaning.
+        </p>
+
+        <!-- Accordion -->
+        <div class="accordion" id="aboutAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Quite and peaceful location near the nature
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+              <div class="accordion-body">
+                We are located away from noisy roads and traffic — close to nature for a peaceful experience.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                Shopping and fitness center inside the complex
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+              <div class="accordion-body">
+                While your car gets pampered, you can shop or hit the gym right inside our complex.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                Lot of parking places, even for your visitors
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+              <div class="accordion-body">
+                No worries about parking — we’ve got ample space for both you and your guests.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-md-6">
+        <img src="./Images/Illustration/about.JPG" class="img-fluid" alt="car wash">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="how-we-work-section py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-5">How <span class="text-warning">We Work</span></h2>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Step 1 -->
+      <div class="col-md-3">
+        <div class="work-step">
+          <div class="icon-circle mb-3">
+            <i class="fas fa-bell"></i>
+          </div>
+          <p class="stage-label">1. STAGE</p>
+          <h5 class="fw-bold">Contacting Us</h5>
+          <p class="description">
+            Call us for a pickup or drive straight up to our workshop and leave the car under our care. We always exceed your expectations!
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-md-3">
+        <div class="work-step">
+          <div class="icon-circle mb-3">
+            <i class="fas fa-car"></i>
+          </div>
+          <p class="stage-label">2. STAGE</p>
+          <h5 class="fw-bold">Car Care System–CCS</h5>
+          <p class="description">
+            Using our state of the art CCS, we will service your car and restore its pristine glory exactly the way it came out of the showroom!
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-md-3">
+        <div class="work-step">
+          <div class="icon-circle mb-3">
+            <i class="fas fa-tools"></i>
+          </div>
+          <p class="stage-label">3. STAGE</p>
+          <h5 class="fw-bold">Multiple Point Check</h5>
+          <p class="description">
+            Based on your service requirements, we will attend to your car’s needs and recommend our own template of CCS for management.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-md-3">
+        <div class="work-step">
+          <div class="icon-circle mb-3">
+            <i class="fas fa-key"></i>
+          </div>
+          <p class="stage-label">4. STAGE</p>
+          <h5 class="fw-bold">We Drop Anywhere</h5>
+          <p class="description">
+            Once the service is completed we would deliver your car to your residence or office according to your choice in the shortest possible time!
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="our-numbers-section py-5">
+  <div class="container-fluid px-0">
+    <div class="row align-items-center g-0">
+      
+      <!-- Left Column -->
+      <div class="col-md-8 bg-light px-5 py-5">
+        <h2 class="fw-bold mb-5">Our <span class="text-warning">Numbers</span></h2>
+        <div class="row text-center">
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 class="fw-bold">50+</h3>
+            <p class="text-muted">Trained Staffs</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <h3 class="fw-bold">20</h3>
+            <p class="text-muted">Branches</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold">1500</h3>
+            <p class="text-muted">Satisfied Clients</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <h3 class="fw-bold">10000</h3>
+            <p class="text-muted">Jobs Done</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-md-4">
+        <div class="image-wrapper">
+          <img src="./Images/Illustration/ournumber.JPG" class="img-fluid" alt="wheel wash">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+   <section class="container py-5">
+    <h2 class="fw-bold mb-4">Our <span class="text-warning">Pricing</span></h2>
+    <div class="row">
+      <!-- Left menu -->
+      <div class="col-md-3 mb-4">
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item fw-semibold text-warning border-0">Medium Car</li>
+          <li class="list-group-item">Compact SUV</li>
+          <li class="list-group-item">Mini Van</li>
+          <li class="list-group-item">Pickup Truck</li>
+        </ul>
+      </div>
+
+      <!-- Pricing cards -->
+      <div class="col-md-9">
+        <div class="row g-4">
+          <!-- Carwash -->
+          <div class="col-md-4">
+            <div class="border border-3 border-warning p-4 h-100 position-relative">
+              <h4 class="fw-bold">Carwash</h4>
+              <h5 class="text-muted mb-4">$79.99</h5>
+              <ul class="list-unstyled">
+                <li>Prewash</li>
+                <li>AC Checkups</li>
+                <li>Waxing</li>
+                <li>Manual Cleaning</li>
+                <li>Interiors Vacuum</li>
+                <li>Lubrication</li>
+              </ul>
+              <button class="btn btn-outline-warning w-100 mt-3">ENQUIRE</button>
+            </div>
+          </div>
+
+          <!-- Express Wash -->
+          <div class="col-md-4">
+            <div class="border border-3 border-warning p-4 h-100 position-relative">
+              <div class="badge bg-dark text-white position-absolute top-0 start-50 translate-middle-x mt-n3 px-3 py-1">Best Value</div>
+              <h4 class="fw-bold mt-4">Express Wash</h4>
+              <h5 class="text-muted mb-4">$99.99</h5>
+              <ul class="list-unstyled">
+                <li>Car Exteriors</li>
+                <li>Car Interiors</li>
+                <li>Car underbody</li>
+                <li>Wheel alignment</li>
+                <li>Brakes</li>
+                <li>Steering</li>
+              </ul>
+              <button class="btn btn-outline-warning w-100 mt-3">ENQUIRE</button>
+            </div>
+          </div>
+
+          <!-- Total Care -->
+          <div class="col-md-4">
+            <div class="border border-3 border-warning p-4 h-100 position-relative">
+              <h4 class="fw-bold">Total Care</h4>
+              <h5 class="text-muted mb-4">$109.69</h5>
+              <ul class="list-unstyled">
+                <li>Paint Protection Film</li>
+                <li>Car mats</li>
+                <li>Glass polishing</li>
+                <li>Dashboard Cleaning</li>
+                <li>AC vent cleaning</li>
+                <li>Interior vacuuming</li>
+              </ul>
+              <button class="btn btn-outline-warning w-100 mt-3">ENQUIRE</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Footer Section -->
+<footer class="footer-section text-light py-5" style="background-color: #000; font-family: 'Poppins', sans-serif;">
+  <div class="container">
+    <div class="row gy-5">
+      <!-- Left Column -->
+      <div class="col-md-6">
+        <h4 class="fw-bold">Car <span class="text-warning">Wash</span></h4>
+        <p class="mb-4 small text-secondary" style="max-width: 550px;">
+          Using state of the art technology, we undertake car wash and servicing of your dream machine.
+          We know how much you value your vehicle. We match your expectations when you leave your car under our care.
+          We restore the originality of your car.
+        </p>
+
+        <p class="mb-1 small"><i class="fas fa-phone me-2 text-warning"></i> +64 345 132 098</p>
+        <p class="mb-4 small"><i class="fas fa-envelope me-2 text-warning"></i> admin@carwash.com</p>
+
+        <h6 class="fw-semibold mb-2">Opening Hours</h6>
+        <p class="mb-1 small">Monday - Saturday <span class="float-end">09.00 - 20.00 hrs</span></p>
+        <p class="small">Sunday <span class="float-end">09.00 - 16.00 hrs</span></p>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-md-6">
+        <h4 class="fw-bold">Newsletter <span class="text-warning">Signup</span></h4>
+        <p class="small text-secondary">If you want to receive our all weekly updates about new offers and discount, signup below.</p>
+
+        <form class="newsletter-form mt-4 position-relative">
+          <input type="email" class="form-control bg-transparent text-light border-bottom border-secondary rounded-0 px-0" placeholder="Your Email">
+          <button type="submit" class="btn position-absolute end-0 top-0 mt-1 me-2 text-warning">
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
